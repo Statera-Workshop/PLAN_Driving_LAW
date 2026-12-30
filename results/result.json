@@ -1,0 +1,17 @@
+{
+ "name": "drv4_law",
+ "group": "P4_DRIVE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean trajectory",
+ "metric": "val way point error in m, 0.5-2 s ahead (lower is better)",
+ "value": 0.7512,
+ "chance": 6.0349,
+ "first10_loss": 1.33286,
+ "last10_loss": 0.05268,
+ "gpu_h": 0.034,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:55",
+ "notes": "LAW (Li et al. 2024): planning from view latents with a latent world model that predicts the next latent from the present one and the planned way points; no perception labels; per step [0.137, 0.43, 0.903, 1.535], reference [2.417, 4.833, 7.244, 9.645]; with the images of other frames 0.7514; continuing the last 0.5 s 0.583 m (uses the measured speed); 4905 train / 813 val windows, 10000 steps, batch 6; peak VRAM 1.7 GiB; seed 777"
+}
